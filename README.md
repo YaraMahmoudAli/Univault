@@ -1,4 +1,4 @@
-# UniVault - Student Hub 1
+# UniVault
 > A cloud platform that gathers lectures, summaries, books and past exams in one place.
 ## Problem
 (To be written)
