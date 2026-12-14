@@ -16,3 +16,4 @@
 1. **Everything in one place:** lectures, summaries, books and past exams are no longer scattered across chat groups and personal drives.
 2. **Saves time and reduces confusion:** students find the latest version quickly, and instructors do not need to re-upload the same files many times.
 3. **Accessible and safe:** cloud storage allows access from any device at any time, and backups protect study materials from being lost.
+4. **Cost-effective:** reduces the need for separate paid cloud storage accounts by keeping shared study materials in one place.
