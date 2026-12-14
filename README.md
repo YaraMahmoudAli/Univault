@@ -7,7 +7,7 @@ Students often struggle to find course materials because they are scattered acro
 - Instructors upload lectures, labs and assignments in one place.
 - Students get read-only access to prevent accidental changes.
 - Files are organised by week (Week 1, Week 2, etc.).
-- Everyone can access the latest version of each file. 
+- Everyone can access the latest version of each file after approval by the instructor or teaching assistant.
 ## Target Users
 (To be written)
 ## Benefits
